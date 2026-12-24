@@ -5,3 +5,7 @@
 # cal command 
 ![cal imgage1](<EXP-1A/cal commands/calender1.png>)
 ![cal image2](<EXP-1A/cal commands/calender2.png>)
+# Login details
+![Login][def]
+
+[def]: image-1.png
