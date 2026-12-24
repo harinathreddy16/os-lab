@@ -7,4 +7,7 @@
 ![cal image2](<EXP-1A/General-Commands/cal commands/calender2.png>)
 # Login details
 ![Login](EXP-1A/General-Commands/LoginDetails/login%20details.png)
-
+# echo-commands
+![echo](EXP-1A/General-Commands/echo-commands/echo.png)
+# Directory commands
+![Directory commands](EXP-1A/DIRECTORY-COMMANDS/dir commands.png)
