@@ -10,4 +10,4 @@
 # echo-commands
 ![echo](EXP-1A/General-Commands/echo-commands/echo.png)
 # Directory commands
-![Directory commands](EXP-1A/DIRECTORY-COMMANDS/dir commands.png)
+![Directory commands](EXP-1A/DIRECTORY-COMMANDS/dir%20commands.png)
