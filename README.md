@@ -11,3 +11,13 @@
 ![echo](EXP-1A/General-Commands/echo-commands/echo.png)
 # Directory commands
 ![Directory commands](EXP-1A/DIRECTORY-COMMANDS/dir%20commands.png)
+# FILE COMMANDS
+## content commands
+![cotent commands-1](<EXP-1A/FILE COMMANDS/Content-Commands/Screenshot 2026-12-26 140638.png>)
+![content commands-2](<EXP-1A/FILE COMMANDS/Content-Commands/Screenshot 2026-12-26 140659.png>)
+### myintro 
+[myintro](<EXP-1A/FILE COMMANDS/Content-Commands/myintro>)
+### myself
+[myself](<EXP-1A/FILE COMMANDS/Content-Commands/myself>)
+### myacademics 
+[myacademics](<EXP-1A/FILE COMMANDS/Content-Commands/myacademics>)
