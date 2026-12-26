@@ -16,8 +16,8 @@
 ![cotent commands-1](<EXP-1A/FILE COMMANDS/Content-Commands/Screenshot 2026-12-26 140638.png>)
 ![content commands-2](<EXP-1A/FILE COMMANDS/Content-Commands/Screenshot 2026-12-26 140659.png>)
 ### myintro 
-[myintro](<EXP-1A/FILE COMMANDS/Content-Commands/myintro>)
+![myintro](<EXP-1A/FILE COMMANDS/Content-Commands/myintro>)
 ### myself
-[myself](<EXP-1A/FILE COMMANDS/Content-Commands/myself>)
+![myself](<EXP-1A/FILE COMMANDS/Content-Commands/myself>)
 ### myacademics 
-[myacademics](<EXP-1A/FILE COMMANDS/Content-Commands/myacademics>)
+![myacademics](<EXP-1A/FILE COMMANDS/Content-Commands/myacademics>)
