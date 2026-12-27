@@ -25,3 +25,6 @@
 ![DMC-2](<EXP-1A/FILE COMMANDS/Directory-Management-commands/Screenshot 2026-12-27 112942.png>)
 ![DMC-3](<EXP-1A/FILE COMMANDS/Directory-Management-commands/Screenshot 2026-12-27 113016.png>)
 ![DMC-4](<EXP-1A/FILE COMMANDS/Directory-Management-commands/Screenshot 2026-12-27 113423.png>)
+# EXP-1B 
+## cd commands
+![alt text](<EXP-1B/Screenshot 2026-12-27 150825.png>)
