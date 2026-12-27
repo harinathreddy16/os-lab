@@ -28,3 +28,9 @@
 # EXP-1B 
 ## cp command
 ![cp command](<EXP-1B/Screenshot 2026-12-27 150825.png>)
+## ls command
+![ls cmd](<EXP-1B/Screenshot 2026-12-27 153008.png>)
+# grep command
+![grep cmd](<EXP-1B/Screenshot 2026-12-27 154322.png>)
+## c code of grep command
+![c code of grep command](<EXP-1B/Screenshot 2026-12-27 154728.png>)
