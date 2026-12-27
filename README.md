@@ -21,3 +21,8 @@
 ![myself](<EXP-1A/FILE COMMANDS/Content-Commands/myself>)
 ### myacademics 
 ![myacademics](<EXP-1A/FILE COMMANDS/Content-Commands/myacademics>)
+# Directory Management Commands
+![DMC-1](<EXP-1A/FILE COMMANDS/Directory-Management-commands/Screenshot 2026-12-27 112745.png>)
+![DMC-2](<EXP-1A/FILE COMMANDS/Directory-Management-commands/Screenshot 2026-12-27 112942.png>)
+![DMC-3](<EXP-1A/FILE COMMANDS/Directory-Management-commands/Screenshot 2026-12-27 113016.png>)
+![DMC-4](<EXP-1A/FILE COMMANDS/Directory-Management-commands/Screenshot 2026-12-27 113423.png>)
