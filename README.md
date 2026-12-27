@@ -1,28 +1,27 @@
 # os-lab
 # Basic UNIX Commands 
 # Date command 
-![Date](<EXP-1/General-Commands/date command/Screenshot 2026-12-21 210012.png>)
+![Date](<EXP-1A/General-Commands/date command/Screenshot 2026-12-21 210012.png>)
 # cal command 
-![cal imgage1](<EXP-1/General-Commands/cal commands/calender1.png>)
-![cal image2](<EXP-1/General-Commands/cal commands/calender2.png>)
+![cal imgage1](<EXP-1A/General-Commands/cal commands/calender2.png>)
 # Login details
-![Login](EXP-1/General-Commands/LoginDetails/login%20details.png)
+![Login](EXP-1A/General-Commands/LoginDetails/login%20details.png)
 # echo-commands
-![echo](EXP-1/General-Commands/echo-commands/echo.png)
+![echo](EXP-1A/General-Commands/echo-commands/echo.png)
 # Directory commands
-![Directory commands](EXP-1/DIRECTORY-COMMANDS/dir%20commands.png)
+![Directory commands](EXP-1A/DIRECTORY-COMMANDS/dir%20commands.png)
 # FILE COMMANDS
 ## content commands
-![cotent commands-1](<EXP-1/FILE COMMANDS/Content-Commands/Screenshot 2026-12-26 140638.png>)
-![content commands-2](<EXP-1/FILE COMMANDS/Content-Commands/Screenshot 2026-12-26 140659.png>)
+![cotent commands-1](<EXP-1A/FILE COMMANDS/Content-Commands/Screenshot 2026-12-26 140638.png>)
+![content commands-2](<EXP-1A/FILE COMMANDS/Content-Commands/Screenshot 2026-12-26 140659.png>)
 ### myintro 
-![myintro](<EXP-1/FILE COMMANDS/Content-Commands/myintro>)
+![myintro](<EXP-1A/FILE COMMANDS/Content-Commands/myintro>)
 ### myself
-![myself](<EXP-1/FILE COMMANDS/Content-Commands/myself>)
+![myself](<EXP-1A/FILE COMMANDS/Content-Commands/myself>)
 ### myacademics 
-![myacademics](<EXP-1/FILE COMMANDS/Content-Commands/myacademics>)
+![myacademics](<EXPA-1/FILE COMMANDS/Content-Commands/myacademics>)
 # Directory Management Commands
-![DMC-1](<EXP-1/FILE COMMANDS/Directory-Management-commands/Screenshot 2026-12-27 112745.png>)
-![DMC-2](<EXP-1/FILE COMMANDS/Directory-Management-commands/Screenshot 2026-12-27 112942.png>)
-![DMC-3](<EXP-1/FILE COMMANDS/Directory-Management-commands/Screenshot 2026-12-27 113016.png>)
-![DMC-4](<EXP-1/FILE COMMANDS/Directory-Management-commands/Screenshot 2026-12-27 113423.png>)
+![DMC-1](<EXP-1A/FILE COMMANDS/Directory-Management-commands/Screenshot 2026-12-27 112745.png>)
+![DMC-2](<EXP-1A/FILE COMMANDS/Directory-Management-commands/Screenshot 2026-12-27 112942.png>)
+![DMC-3](<EXP-1A/FILE COMMANDS/Directory-Management-commands/Screenshot 2026-12-27 113016.png>)
+![DMC-4](<EXP-1A/FILE COMMANDS/Directory-Management-commands/Screenshot 2026-12-27 113423.png>)
